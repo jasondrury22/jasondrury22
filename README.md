@@ -1,4 +1,7 @@
-## Hi there 👋
+### 🎓 Certifications
+<a href="https://www.credly.com/badges/fac0e366-197e-40ea-8bb8-569623cd02ab/public_url">
+  <img src="https://images.credly.com/size/680x680/images/9de9a2f7-3259-4720-bb74-095563bb1e49/blob" width="150" height="150" alt="AWS GenAI Developer Badge">
+</a>
 
 <!--
 **jasondrury22/jasondrury22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
